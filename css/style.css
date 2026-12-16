@@ -44,3 +44,9 @@ footer{background:var(--az);color:#fff;border-top:6px solid var(--am);font-size:
 .pb{background:linear-gradient(120deg,rgba(12,20,102,.93),rgba(28,47,156,.78)),url(../img/borba-aerea.jpg) center 40%/cover}
 .sl img{object-position:center 45%}
 .src{font-size:12px;color:var(--mt);margin:10px 0 0}
+/* correções mobile */
+html,body{max-width:100%;overflow-x:clip}
+.head form{min-width:0}.head input{min-width:0;width:100%}.head form button{flex:none;white-space:nowrap}
+.tabs{flex-wrap:wrap}.docs{word-break:break-word}
+@media(max-width:640px){.head .w{padding:10px 16px;gap:10px}.head img{height:54px;margin:0 auto}.head form{flex:1 1 100%}.head input{padding:10px 14px;font-size:16px}.util .w{padding:6px 16px;font-size:11px}.util .w>div:first-child{display:none}.util .w{justify-content:flex-end}.w{padding-left:16px;padding-right:16px}.hero{height:260px}.cap{padding:60px 0 28px}.cap h2{font-size:22px}.strip .w{grid-template-columns:1fr 1fr}.strip .w>div{padding:10px 12px}.tabs button{padding:7px 14px;font-size:13px}.pb h1{font-size:26px}.kpi b{font-size:22px}.ed .btn{display:inline-block}.bn{padding:18px}table{font-size:12px}th,td{padding:8px 6px}}
+@media(max-width:520px){.g5{grid-template-columns:1fr 1fr}.ic{padding:14px 6px;font-size:12px}}
